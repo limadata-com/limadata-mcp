@@ -1,6 +1,6 @@
 # Limadata MCP Server
 
-Connect Limadata directly to Claude and other AI agents via the [Model Context Protocol](https://modelcontextprotocol.io).
+Connect [Limadata](https://limadata.com/) directly to Claude and other AI agents via the [Model Context Protocol](https://modelcontextprotocol.io).
 
 The Limadata MCP server exposes every Limadata tool to your AI agent. Ask Claude to enrich a contact, find a work email, look up a company, or research a prospect — it uses Limadata under the hood and bills your credits automatically.
 
@@ -68,25 +68,24 @@ All tools become available automatically once the server is connected. **Credits
 
 | Tool | Cost | Description |
 |---|---|---|
-| `enrich_person` | 1–5 credits | Full professional profile from a LinkedIn URL or email — work history, education, skills, current company |
-| `enrich_company` | 1 credit | Firmographic data from a domain or LinkedIn URL — industry, headcount, funding, tech stack, and more |
+| `enrich_person` | 1–5 credits | Full professional profile from a professional network URL or email — work history, education, skills, current company |
+| `enrich_company` | 1 credit | Firmographic data from a domain or professional network URL — industry, headcount, funding, tech stack, and more |
 
 ### Contact Discovery
 
 | Tool | Cost | Description |
 |---|---|---|
 | `find_work_email` | 1 credit | Work email from full name + company domain. Charged only when found |
-| `find_work_email_from_linkedin` | 3 credits | Work email from a LinkedIn profile URL. Resolves current company automatically |
-| `find_personal_email` | 5 credits | Personal email (Gmail, etc.) from LinkedIn, GitHub, X, or work email |
+| `find_personal_email` | 5 credits | Personal email (Gmail, etc.) from professional network, GitHub, X, or work email |
 | `verify_email` | 0.3 credits | Verify deliverability using real-time SMTP and identity checks |
-| `find_phone_number` | 10 credits | Phone numbers from a LinkedIn URL, or name + company. Charged only when found |
+| `find_phone_number` | 10 credits | Phone numbers from a professional network URL, or name + company. Charged only when found |
 | `find_hashed_emails` | 1 credit | SHA-256 hashed emails for ad audience matching on Meta, Google, X, and Reddit |
 
 ### Identity
 
 | Tool | Cost | Description |
 |---|---|---|
-| `identity_resolution` | 2 credits | Find LinkedIn, GitHub, X, and Facebook profiles from name + company or domain |
+| `identity_resolution` | 2 credits | Find professional network, GitHub, X, and Facebook profiles from name + company or domain |
 | `reverse_email_lookup` | 5 credits | Find social profiles from any email address — work or personal |
 
 ### Social & Jobs
@@ -131,7 +130,7 @@ Searches for Sarah Johnson at Stripe, enriches her profile, then finds her work 
 Enriches `notion.so`, finds the VP of Engineering via web search, then enriches that person's profile.
 
 **Bulk list enrichment**
-> "Here are 10 LinkedIn URLs from our CRM. Enrich each one and give me a table with name, title, company, and email."
+> "Here are 10 professional network URLs from our CRM. Enrich each one and give me a table with name, title, company, and email."
 
 Calls `enrich_person` for each URL in parallel, then formats a clean summary table.
 
